@@ -1,9 +1,9 @@
 # Fresh Quiz — Fresh + Preact
 
+**Project type:** Academic project · Web Systems Programming
+
 A real-time multiplayer quiz about web fundamentals: create a room, share its
 code, and compete with friends through timed questions and a live leaderboard.
-
-**Status:** Playable learning project · Original Fresh/Preact implementation.
 
 [![CI](https://github.com/ErickHTF/freshQuiz/actions/workflows/ci.yml/badge.svg)](https://github.com/ErickHTF/freshQuiz/actions/workflows/ci.yml)
 ![Deno](https://img.shields.io/badge/Deno-2-000000?logo=deno&logoColor=white)
@@ -107,7 +107,7 @@ lifecycle.
 
 ## Project context
 
-This is the original implementation of Fresh Quiz. The
+This is the original implementation of Fresh Quiz, developed for Web Systems Programming. The
 [Angular + Spring Boot version](https://github.com/ErickHTF/angular-spring-quiz)
 explores the same game with a different stack while preserving its rules,
 PostgreSQL schema and SSE approach.
