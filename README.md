@@ -107,7 +107,8 @@ lifecycle.
 
 ## Project context
 
-This is the original implementation of Fresh Quiz, developed for Web Systems Programming. The
+This is the original implementation of Fresh Quiz, developed for Web Systems
+Programming. The
 [Angular + Spring Boot version](https://github.com/ErickHTF/angular-spring-quiz)
 explores the same game with a different stack while preserving its rules,
 PostgreSQL schema and SSE approach.
